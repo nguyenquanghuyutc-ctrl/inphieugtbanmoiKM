@@ -19,7 +19,7 @@
         @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
         .hidden { opacity: 0; pointer-events: none; }
         .demo-watermark { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-30deg); font-size: 8vw; line-height: 1.1; color: rgba(255, 0, 0, 0.08); font-weight: bold; text-transform: uppercase; text-align: center; z-index: 1; pointer-events: none; white-space: nowrap; }
-        
+
         @media print {
             body { -webkit-print-color-adjust: exact; print-color-adjust: exact; background: white !important; margin: 0 !important; padding: 0 !important; overflow: hidden; }
             .no-print, #loading-overlay { display: none !important; }
@@ -29,13 +29,13 @@
             body.format-a4, body.format-a4-no-qr { page: a4-portrait; } body.format-a5 { page: a5-landscape; } body.format-80mm { page: receipt-80mm; }
             * { page-break-before: avoid; page-break-after: avoid; }
         }
-        
+
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { background: #eef2f5; font-family: 'Inter', Arial, sans-serif; }
         .bill-container { background: white; color: #333; position: relative; visibility: hidden; }
         .text-right { text-align: right; } .text-center { text-align: center; } .text-bold { font-weight: bold; } .company-name { font-weight: bold; }
         .error-message { color: red; font-size: 0.8em; padding: 10px; border: 1px dashed red; }
-        
+
         .print-options { position: fixed; top: 10px; right: 10px; background: #fff; padding: 10px; border: 1px solid #ddd; border-radius: 8px; z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.08); display: flex; flex-direction: column; gap: 8px; transition: 0.3s; }
         .options-row { display: flex; justify-content: center; align-items: center; gap: 8px; }
         .print-options button { margin: 0; padding: 8px 12px; height: 44px; cursor: pointer; border: none; border-radius: 6px; color: white; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: all 0.2s ease-in-out; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: 14px; gap: 8px; }
@@ -48,7 +48,7 @@
         .icon-print { position: relative; width: 24px; height: 22px; } .icon-print .printer-top { position: absolute; top: 0; left: 2px; width: 20px; height: 8px; border: 2px solid white; border-bottom: none; } .icon-print .printer-body { position: absolute; bottom: 0; left: 0; width: 24px; height: 12px; background: white; border-radius: 2px; } .icon-print .paper { position: absolute; top: 4px; left: 6px; width: 12px; height: 4px; background: #eee; }
         .product-note { font-size: 0.9em; color: #555; font-style: italic; }
         .products-table { width: 100%; border-collapse: collapse; }
-        
+
         .print-options button.btn-a4-purple { background-color: #6f42c1; }
         #website-link { color: inherit; text-decoration: none; }
         #website-link:hover { text-decoration: underline; color: #0056b3; }
@@ -70,9 +70,9 @@
         .format-80mm .order-qr-code img { width: 32px; height: 32px; }
         .format-80mm .label-email { display: none; }
         .format-80mm .main-title-container { text-align: center; font-size: 18px; font-weight: bold; margin: 15px 0; } .format-80mm .order-number-subtitle { font-size: 11px; text-align: center; margin-top: -10px; margin-bottom: 10px;} .format-80mm .customer-details { margin-bottom: 15px; font-size: 11px; }
-        
+
         .format-80mm .customer-address-row { display: block; margin-bottom: 3px; }
-        
+
         .format-80mm .customer-details-row { display: flex; justify-content: space-between; margin-bottom: 3px; } .format-80mm .row-stack-on-receipt { display: block; } .format-80mm .row-stack-on-receipt > span { display: block; margin-bottom: 3px; } .format-80mm .products-table { font-size: 10px; } .format-80mm .products-table th, .format-80mm .products-table td { padding: 3px 2px; border-bottom: 1px solid #ddd; word-break: break-all; text-align: left;}
         .format-80mm .col-stt, .format-80mm .col-msp, .format-80mm .col-dvt, .format-80mm .col-ghi-chu { display: none; }
         .format-80mm .products-table .col-sanpham[data-msp]:before { content: attr(data-msp) " | "; font-weight: bold; }
@@ -87,7 +87,7 @@
         .format-80mm .products-table th.col-dongia, .format-80mm .products-table th.col-thanhtien { font-size: 0; line-height: 1.1; text-align: right; vertical-align: middle; }
         .format-80mm .products-table th.col-dongia::before { content: "Đơn\AGiá"; font-size: 10px; white-space: pre; }
         .format-80mm .products-table th.col-thanhtien::before { content: "Thành\ATiền"; font-size: 10px; white-space: pre; }
-        
+
         .format-80mm .promo-row { background-color: transparent !important; }
         .format-80mm .promo-row .col-sanpham { color: #000; }
         .format-80mm .promo-badge { font-size: 8px; padding: 1px 3px; border: 1px solid #000; color: #000; background: transparent; }
@@ -101,7 +101,7 @@
         .format-a4 .logo, .format-a5 .logo, .format-a4-no-qr .logo { max-width: 60px; } .format-a4 .company-name, .format-a5 .company-name, .format-a4-no-qr .company-name { font-size: 1.6em; color: #0056b3; font-weight: 700; } .format-a4 .main-title-container, .format-a5 .main-title-container, .format-a4-no-qr .main-title-container { text-align: center; letter-spacing: 1px; color: #2c3e50; z-index: 2; position: relative; text-transform: uppercase;}
         .order-number-subtitle { text-align: center; font-size: 0.9em; color: #666; margin-bottom: 15px; } .format-a4 .customer-details, .format-a5 .customer-details, .format-a4-no-qr .customer-details { margin-bottom: 15px; margin-top: 10px; z-index: 2; position: relative; } .format-a4 .customer-details-row, .format-a5 .customer-details-row, .format-a4-no-qr .customer-details-row { display: flex; justify-content: space-between; padding: 4px 0; } .customer-address-row { padding: 4px 0; }
         .format-a4 .row-stack-on-receipt, .format-a5 .row-stack-on-receipt, .format-a4-no-qr .row-stack-on-receipt { display: none; }
-        
+
         .format-a4 .products-table, .format-a5 .products-table, .format-a4-no-qr .products-table { border: 1px solid #dee2e6; border-radius: 4px; border-collapse: separate; border-spacing: 0; overflow: hidden; z-index: 2; position: relative; }
         .format-a4 .products-table th, .format-a4 .products-table td, .format-a5 .products-table th, .format-a5 .products-table td, .format-a4-no-qr .products-table th, .format-a4-no-qr .products-table td { border-bottom: 1px solid #dee2e6; border-right: 1px solid #dee2e6; vertical-align: middle; }
         .format-a4 .products-table th:last-child, .format-a4 .products-table td:last-child, .format-a5 .products-table th:last-child, .format-a5 .products-table td:last-child, .format-a4-no-qr .products-table th:last-child, .format-a4-no-qr .products-table td:last-child { border-right: none; }
@@ -109,7 +109,7 @@
         .format-a4 .products-table thead tr, .format-a5 .products-table thead tr, .format-a4-no-qr .products-table thead tr { background-color: #f4f6f8; color: #333; }
         .format-a4 .products-table th, .format-a5 .products-table th, .format-a4-no-qr .products-table th { text-transform: uppercase; font-size: 0.85em; white-space: nowrap; font-weight: 600; padding: 10px 8px;}
         .format-a4 .products-table tbody tr:nth-child(even), .format-a5 .products-table tbody tr:nth-child(even), .format-a4-no-qr .products-table tbody tr:nth-child(even) { background-color: #fbfbfc; }
-        
+
         .format-a4 .products-table .col-stt, .format-a5 .products-table .col-stt, .format-a4-no-qr .products-table .col-stt { width: 4%; text-align: center; }
         .format-a4 .products-table .col-msp, .format-a5 .products-table .col-msp, .format-a4-no-qr .products-table .col-msp { width: 12%; }
         .format-a4 .products-table .col-dvt, .format-a5 .products-table .col-dvt, .format-a4-no-qr .products-table .col-dvt { width: 6%; text-align: center; }
@@ -139,7 +139,7 @@
         .format-a4 .total-row, .format-a4-no-qr .total-row { padding: 8px 10px; }
         .format-a4 .total-final,  .format-a4-no-qr .total-final { padding: 12px 10px; margin-top: 5px;}
         .format-a4 .footer, .format-a4-no-qr .footer { margin-top: 30px; padding-top: 15px; border-top: 1px solid #eef2f5; font-size: 0.9em; color: #777; }
-        
+
         /* === A4 (NO QR) FORMAT STYLES === */
         .format-a4-no-qr .payment-section { display: none; }
         .format-a4-no-qr .bottom-section { flex-direction: column; align-items: flex-start; gap: 15px; }
@@ -229,7 +229,7 @@
                 <div class="customer-address-row">
                     <span><span class="text-bold">Địa chỉ:</span> <span id="customer-address"></span></span>
                 </div>
-                
+
                 <div class="customer-details-row" id="nv-row" style="display:none; margin-top: 4px;">
                     <span><span class="text-bold">NV Phụ trách:</span> <span id="nhan-vien-phu-trach"></span></span>
                     <span></span>
@@ -304,16 +304,16 @@
         // Các hàm tiện ích
         async function convertImageToBase64(imgElement) { if (!imgElement || !imgElement.src || imgElement.src.startsWith('data:image')) { return; } const originalSrc = imgElement.src; const processBlob = (blob) => new Promise((resolve, reject) => { const reader = new FileReader(); reader.onloadend = () => { imgElement.src = reader.result; resolve(reader.result); }; reader.onerror = reject; reader.readAsDataURL(blob); }); try { const response = await fetch(originalSrc); if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`); await processBlob(await response.blob()); } catch (error) { console.warn(`Direct image fetch failed, trying proxy. Error: ${error.message}`); const proxyUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent(originalSrc)}`; try { const proxyResponse = await fetch(proxyUrl); if (!proxyResponse.ok) throw new Error(`Proxy HTTP error! status: ${proxyResponse.status}`); await processBlob(await proxyResponse.blob()); } catch (proxyError) { console.error(`Failed to fetch image via proxy. Error: ${proxyError.message}`); } } }
         async function downloadPDF() { const element = document.querySelector('.bill-container'); const printOptionsPanel = document.querySelector('.print-options'); const orderNumber = document.getElementById('order-number').textContent || 'unknown'; const filename = `HoaDon-${orderNumber}.pdf`; printOptionsPanel.style.display = 'none'; document.body.classList.add('export-mode'); const allImages = Array.from(document.querySelectorAll('#logo-img, #qr-code-container img, #order-qr-code img')); await Promise.all(allImages.map(img => convertImageToBase64(img))); let jspdfConfig = { unit: 'mm', format: 'a4', orientation: 'portrait' }; if (document.body.classList.contains('format-a5')) { jspdfConfig = { unit: 'mm', format: 'a5', orientation: 'landscape' }; } else if (document.body.classList.contains('format-80mm')) { jspdfConfig = { unit: 'mm', format: [80, 297], orientation: 'portrait' }; } const opt = { margin: 0, filename: filename, image: { type: 'jpeg', quality: 0.98 }, html2canvas: { scale: 3, useCORS: true, logging: false, backgroundColor: '#ffffff' }, jsPDF: jspdfConfig, pagebreak: { mode: ['avoid-all', 'css', 'legacy'] } }; try { await html2pdf().from(element).set(opt).save(); } catch (error) { console.error("Error creating PDF:", error); alert("Đã có lỗi xảy ra khi tạo file PDF. Vui lòng thử lại."); } finally { document.body.classList.remove('export-mode'); printOptionsPanel.style.display = 'flex'; } }
-        
+
         function getUrlParameter(name) { const urlParams = new URLSearchParams(window.location.search); return urlParams.get(name) || ''; }
-        
+
         function cleanNumberString(s) { if (typeof s !== 'string') return String(s); return s.replace(/,/g, ''); }
         function getBankCodeFromName(bankName) { if (!bankName) return null; const bankMap = { 'vietinbank': '970415', 'vtb': '970415', 'vcb': '970436', 'vietcombank': '970436', 'bidv': '970418', 'agribank': '970405', 'mbbank': '970422', 'mb': '970422', 'techcombank': '970407', 'tcb': '970407', 'acb': '970416', 'vpbank': '970432', 'tpbank': '970423', 'sacombank': '970403', 'kienlongbank': '970452', 'klb': '970452' }; const formattedName = bankName.toLowerCase().replace(/\s/g, ''); return bankMap[formattedName] || null; }
         function formatCurrency(amount) { const cleanAmount = cleanNumberString(amount); if (cleanAmount === null || cleanAmount === '' || isNaN(cleanAmount)) return '0'; return parseInt(cleanAmount).toLocaleString('vi-VN'); }
         function formatDate(dateString) { if (!dateString) return new Date().toLocaleDateString('vi-VN'); try { const date = new Date(dateString); return isNaN(date) ? new Date().toLocaleDateString('vi-VN') : date.toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric' }); } catch (error) { return dateString; } }
         function numberToWords(numStr) { const num = parseInt(cleanNumberString(numStr), 10); if (isNaN(num) || num === null) return 'Không đồng'; if (num === 0) return 'Không đồng'; const ones = ['', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín'], tens = ['', 'mười', 'hai mươi', 'ba mươi', 'bốn mươi', 'năm mươi', 'sáu mươi', 'bảy mươi', 'tám mươi', 'chín mươi'], scales = ['', 'nghìn', 'triệu', 'tỷ']; function convertHundreds(n) { let result = ''; const h = Math.floor(n / 100), t = Math.floor((n % 100) / 10), o = n % 10; if (h > 0) { result += ones[h] + ' trăm'; } if (t > 0) { if (h > 0) result += ' '; if (t === 1) { result += 'mười'; if (o === 5) result += ' lăm'; else if (o > 0) result += ' ' + ones[o]; } else { result += tens[t]; if (o === 1) result += ' mốt'; else if (o === 5) result += ' lăm'; else if (o > 0) result += ' ' + ones[o]; } } else if (o > 0) { if (h > 0) result += ' linh '; result += ones[o]; } return result; } let result = '', scaleIndex = 0, n = num; while (n > 0) { const group = n % 1000; if (group > 0) { result = convertHundreds(group) + (scales[scaleIndex] ? ' ' + scales[scaleIndex] : '') + (result ? ' ' + result : ''); } n = Math.floor(n / 1000); scaleIndex++; } result = result.trim(); return result.charAt(0).toUpperCase() + result.slice(1) + ' đồng'; }
-        
-        // --- NÂNG CẤP: BỘ LỌC TỰ CHỈNH ĐƠN VỊ TÍNH CHO HÀNG TẶNG ---
+
+        // --- NÂNG CẤP: BỘ LỌC TỰ CHỈNH ĐƠN VỊ TÍNH CHO HÀNG TẶNG + HIỆN TIỀN GIẢM GIÁ ---
         function displayProducts(productsJson) {
             const tbody = document.getElementById('products-list');
             tbody.innerHTML = '';
@@ -338,26 +338,32 @@
                     dvtDict[p.msp] = p.dvt;
                 }
             });
-            
+
             products.forEach((p, index) => {
-                const isPromo = (parseFloat(p.dongia) === 0 || parseFloat(p.thanhtien) === 0);
-                
-                const sanPhamHtml = isPromo 
+                // Quà tặng thật: cả đơn giá lẫn thành tiền đều = 0
+                const isGift = (parseFloat(p.dongia) === 0 && parseFloat(p.thanhtien) === 0);
+                // Dòng giảm giá tiền mặt (không phải hàng vật lý): nhận diện qua tên sản phẩm cố định do engine đặt
+                const isDiscount = (p.sanpham === 'Giảm giá khuyến mại');
+                const isPromo = isGift || isDiscount;
+
+                const sanPhamHtml = isGift
                     ? `${p.sanpham || ''} <span class="promo-badge">🎁 Quà tặng</span>`
+                    : isDiscount
+                    ? `${p.sanpham || ''} <span class="promo-badge">🏷️ Chiết khấu</span>`
                     : p.sanpham || '';
-                    
-                const donGiaHtml = isPromo ? '0' : formatCurrency(p.dongia);
-                const thanhTienHtml = isPromo ? '0' : formatCurrency(p.thanhtien);
+
+                const donGiaHtml = isGift ? '0' : formatCurrency(p.dongia);
+                const thanhTienHtml = isGift ? '0' : formatCurrency(p.thanhtien);
 
                 // Nếu là hàng tặng mà ĐVT lại bị biến thành số (như 15), tự động kéo ĐVT chuẩn thả xuống
                 let currentDvt = p.dvt || '';
-                if (isPromo && !isNaN(currentDvt) && currentDvt.toString().trim() !== '' && dvtDict[p.msp]) {
+                if (isGift && !isNaN(currentDvt) && currentDvt.toString().trim() !== '' && dvtDict[p.msp]) {
                     currentDvt = dvtDict[p.msp];
                 }
 
                 const row = document.createElement('tr');
                 if (isPromo) row.className = 'promo-row';
-                
+
                 row.innerHTML = `
                     <td class="col-stt">${index + 1}</td>
                     <td class="col-msp">${p.msp || ''}</td>
@@ -371,19 +377,19 @@
                 tbody.appendChild(row);
             });
         }
-        
+
         function generateVietQR(bankCode, accountNumber, amount, description, accountHolder) { return `https://img.vietqr.io/image/${bankCode}-${accountNumber}-compact2.png?amount=${amount}&addInfo=${encodeURIComponent(description)}&accountName=${encodeURIComponent(accountHolder)}`; }
         function updateQRCode(amount, orderNumber, bankCode, accountNumber, accountHolder) { return new Promise((resolve, reject) => { const qrContainer = document.getElementById('qr-code-container'); if (!amount || !bankCode || !accountNumber || isNaN(parseInt(amount)) || parseInt(amount) <= 0) { qrContainer.innerHTML = '<div class="error-message">Lỗi: Dữ liệu thanh toán không hợp lệ.</div>'; reject('Dữ liệu QR không hợp lệ'); return; } const description = orderNumber || ''; const qrUrl = generateVietQR(bankCode, accountNumber, amount, description, accountHolder); const qrImage = new Image(); qrImage.crossOrigin = 'anonymous'; qrContainer.innerHTML = '<p style="font-size:12px; color:#888;">Đang tạo mã QR...</p>'; qrImage.onload = () => { qrContainer.innerHTML = ''; qrContainer.appendChild(qrImage); resolve(); }; qrImage.onerror = () => { qrContainer.innerHTML = '<div class="error-message">Không thể tạo mã QR.</div>'; reject('Lỗi tải ảnh QR'); }; qrImage.src = qrUrl; }); }
         function displayOrderQRCode(orderNumber) { const container = document.getElementById('order-qr-code'); if (container && orderNumber) { const qrImg = new Image(); qrImg.crossOrigin = 'anonymous'; qrImg.src = `https://quickchart.io/qr?text=${encodeURIComponent(orderNumber)}&size=64`; container.innerHTML = ''; container.appendChild(qrImg); } }
-        
+
         function populateInvoice(data) {
             try {
                 let finalWebsite = data.website || 'N/A';
                 try { if (finalWebsite && finalWebsite.startsWith('{') && finalWebsite.endsWith('}')) { const websiteObj = JSON.parse(finalWebsite); finalWebsite = websiteObj.Url || finalWebsite; } } catch (e) {}
                 const bankCode = getBankCodeFromName(data.bankName);
                 document.getElementById('ten_cong_ty').textContent = data.tenCongTy || 'Tên Công Ty';
-                document.getElementById('dia_chi').textContent = data.diaChi || 'N/A'; document.getElementById('so_dien_thoai').textContent = data.soDienThoai || 'N/A'; document.getElementById('email').textContent = data.email || 'N/A'; document.getElementById('footer_so_dien_thoai').textContent = data.soDienThoai || 'N/A'; 
-                
+                document.getElementById('dia_chi').textContent = data.diaChi || 'N/A'; document.getElementById('so_dien_thoai').textContent = data.soDienThoai || 'N/A'; document.getElementById('email').textContent = data.email || 'N/A'; document.getElementById('footer_so_dien_thoai').textContent = data.soDienThoai || 'N/A';
+
                 const websiteSpan = document.getElementById('website');
                 const websiteLink = document.getElementById('website-link');
                 if (websiteSpan && websiteLink) {
@@ -396,7 +402,7 @@
                 }
 
                 document.getElementById('order-number').textContent = data.orderNumber || 'N/A'; document.getElementById('order-date').textContent = formatDate(data.orderDate); document.getElementById('customer-name').textContent = data.customerName || 'Khách lẻ';
-                
+
                 const phoneContainer = document.getElementById('phone-container');
                 if (data.customerPhone) {
                     document.getElementById('customer-phone').textContent = data.customerPhone;
@@ -420,7 +426,7 @@
                 } else {
                     nvContainer.style.display = 'none';
                 }
-                
+
                 document.getElementById('print-time').textContent = new Date().toLocaleString('vi-VN');
                 document.getElementById('subtotal').textContent = formatCurrency(data.subtotal) + ' VNĐ';
                 document.getElementById('discount').textContent = formatCurrency(data.discount) + ' VNĐ';
@@ -441,24 +447,24 @@
         function loadDataFromUrl() {
             // LẤY ĐÚNG BIẾN NHƯ CÔNG THỨC APPSHEET GỐC CỦA SẾP
             const data = {
-                orderNumber: getUrlParameter('so_don_hang'), 
-                orderDate: getUrlParameter('ngay_dat'), 
-                customerName: getUrlParameter('khach_hang'), 
-                customerPhone: getUrlParameter('sdt_khach_hang'), 
+                orderNumber: getUrlParameter('so_don_hang'),
+                orderDate: getUrlParameter('ngay_dat'),
+                customerName: getUrlParameter('khach_hang'),
+                customerPhone: getUrlParameter('sdt_khach_hang'),
                 diaChiKhachHang: getUrlParameter('dia_chi_khach_hang'),
                 employeeName: getUrlParameter('ten_nguoi_lap'),
-                subtotal: getUrlParameter('thanh_tien'), 
-                discount: getUrlParameter('giam_gia'), 
+                subtotal: getUrlParameter('thanh_tien'),
+                discount: getUrlParameter('giam_gia'),
                 totalAfterDiscount: getUrlParameter('tong_tien_sau_ck'),
-                notes: getUrlParameter('ghi_chu'), 
-                productsJson: getUrlParameter('products'), 
-                bankName: getUrlParameter('bank_name'), 
-                accountNumber: getUrlParameter('account_number'), 
+                notes: getUrlParameter('ghi_chu'),
+                productsJson: getUrlParameter('products'),
+                bankName: getUrlParameter('bank_name'),
+                accountNumber: getUrlParameter('account_number'),
                 accountHolder: getUrlParameter('account_holder'),
-                tenCongTy: getUrlParameter('ten_cong_ty'), 
-                diaChi: getUrlParameter('dia_chi'), 
-                soDienThoai: getUrlParameter('so_dien_thoai'), 
-                email: getUrlParameter('email'), 
+                tenCongTy: getUrlParameter('ten_cong_ty'),
+                diaChi: getUrlParameter('dia_chi'),
+                soDienThoai: getUrlParameter('so_dien_thoai'),
+                email: getUrlParameter('email'),
                 website: getUrlParameter('website')
             };
             return populateInvoice(data);
@@ -489,7 +495,7 @@
             ];
             const subtotal = 5700000; const discount = 200000; const totalAfterDiscount = subtotal - discount;
             const data = {
-                tenCongTy: 'CÔNG TY TNHH CHẾ BIẾN HẢI SẢN BA LÀNG', diaChi: 'Số 05, đường Đỗ Đại, TDP Thượng Hải, phường Tĩnh Gia, Thanh Hóa', soDienThoai: '0976459995', email: 'balangth@balang.com.vn', website: 'www.balang.com.vn',
+                tenCongTy: 'CÔNG TY TNHH CHẾ BIẾN HẢI SẢN BA LÀNG', diaChi: 'Số 05, đường Đỗ Đại, TDP Thượng Hải, phường Tĩnh Gia, Thanh Hóa', soDienThoai: '0976459995', email: 'balangth@balang.com.vn', website: '[www.balang.com.vn](https://www.balang.com.vn)',
                 orderNumber: 'DEMO-EMS-001', orderDate: new Date().toISOString(), customerName: 'Khách hàng Demo', customerPhone: '0988776655', diaChiKhachHang: '25/10 Hậu Giang, Phường 4, Quận Tân Bình, TP.HCM', employeeName: 'Nguyễn Trọng Khánh',
                 subtotal: subtotal.toString(), discount: discount.toString(), totalAfterDiscount: totalAfterDiscount.toString(),
                 notes: 'MST: 0316870151. Đại diện pháp luật: Nguyễn Tấn Hiền.', productsJson: JSON.stringify(demoProducts),
@@ -498,13 +504,13 @@
             const watermark = document.createElement('div'); watermark.className = 'demo-watermark'; watermark.innerHTML = 'Bản Demo<br><span style="font-size: 0.5em; letter-spacing: 1px;">EMS SOLUTION</span>'; document.getElementById('bill-container').appendChild(watermark);
             return populateInvoice(data);
         }
-        
+
         // --- NÂNG CẤP: UPDATE UI CHO NÚT BẤM KHI ĐỔI FORMAT ---
         function changeFormat(format) {
-            document.body.className = ''; 
+            document.body.className = '';
             document.body.classList.add('format-' + format);
             if (format === 'a4-no-qr') { document.body.classList.add('format-a4'); }
-            
+
             // Xử lý Active Menu UI
             document.querySelectorAll('.format-btn').forEach(btn => btn.classList.remove('active'));
             const activeBtn = document.querySelector(`.btn-${format}`);
@@ -512,7 +518,7 @@
 
             const totalsLabels = document.querySelectorAll('.totals-box .total-row > span:first-child');
             totalsLabels.forEach(label => { if (label.dataset.originalText) { label.innerHTML = label.dataset.originalText; } });
-            
+
             if (format === '80mm') {
                 const paymentSection = document.querySelector('.payment-section');
                 const totalsBox = document.querySelector('.totals-box');
@@ -531,7 +537,7 @@
                 if (paymentSection && leftBottomSection) { leftBottomSection.prepend(paymentSection); }
             }
         }
-        
+
         async function initializeApp() {
             const loader = document.getElementById('loading-overlay');
             const container = document.getElementById('bill-container');
